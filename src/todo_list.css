@@ -1,0 +1,116 @@
+body {
+  background: linear-gradient(135deg, #5e88d5, #60c48b);
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: 'Courier New', Courier, monospace, Helvetica, sans-serif;
+}
+
+
+.container {
+  max-width: 500px;
+  margin: 70px auto;
+  padding: 20px;
+  background-color: #14c2c2ef;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(57, 214, 133, 0.342);
+  text-align: center;
+}
+
+
+.container h1 {
+  margin-bottom: 20px;
+  color: #a79b7a;
+}
+
+
+.container input {
+  width: 70%;
+  padding: 10px;
+  border-radius: 6px;
+  border: 1px solid #9e6363;
+  outline: none;
+  margin-right: 5px;
+}
+
+
+.container button {
+  padding: 10px 14px;
+  border: none;
+  border-radius: 6px;
+  background-color: #ffffff;
+  background: #fdc9c9;
+  color: rgb(139, 116, 38);
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.container button:hover {
+  background-color: #36ab36;
+color: #000000;
+
+}
+
+
+.container ul {
+  list-style: none;
+  margin-top: 40px;
+  padding: 0;
+}
+
+
+.container li {
+  background-color: rgb(158, 206, 238);
+  padding: 10px;
+  margin-bottom: 10px;
+  border-radius: 10px;
+  border: 1px solid #000000;
+  text-align: left;
+}
+
+
+.clear-btn:hover {
+  background-color: rgb(64, 143, 207);
+}
+
+.input-area {
+  display: flex;
+  gap: 15px;
+}
+
+
+.container li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+
+.done {
+  text-decoration: line-through;
+  color: gray;
+  background-color: #000000;
+}
+
+
+.status-btn {
+  background-color: #2196f3;
+  color: rgb(197, 91, 91);
+  border: none;
+  border-radius: 5px;
+  padding: 5px 8px;
+  cursor: pointer;
+}
+
+.status-btn:hover {
+  background-color: #1976d2;
+}

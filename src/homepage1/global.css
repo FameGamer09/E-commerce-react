@@ -1,0 +1,148 @@
+/* 1. CSS RESET & VARIABLES */
+:root {
+  --primary-black: #222222;
+  --light-grey: #f8f9fa;
+  --border-color: #e5e5e5;
+  --text-muted: #6c757d;
+  --transition: all 0.3s ease;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  line-height: 1.6;
+  color: var(--primary-black);
+  overflow-x: hidden;
+}
+
+/* 2. LAYOUT UTILITIES */
+.container {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+section {
+  padding: 60px 0;
+}
+
+/* 3. BUTTONS */
+.btn-primary {
+  background-color: var(--primary-black);
+  color: white;
+  padding: 12px 28px;
+  border: none;
+  font-size: 14px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  cursor: pointer;
+  transition: var(--transition);
+}
+
+.btn-primary:hover {
+  background-color: #444;
+}
+
+/* 4. RESPONSIVE NAVIGATION */
+.nav-wrapper {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 0;
+}
+
+.nav-links {
+  display: none; /* Hidden on mobile by default */
+}
+
+/* 5. RESPONSIVE GRIDS (The Magic Part) */
+
+/* Default: 1 column for mobile */
+.grid-collections, .grid-products, .grid-footer {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 20px;
+}
+
+/* 6. MEDIA QUERIES FOR LARGER DEVICES */
+
+/* Tablets (768px and up) */
+@media (min-width: 768px) {
+  .nav-links {
+    display: flex;
+    gap: 30px;
+  }
+
+  /* 2 columns for products on tablets */
+  .grid-products {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  /* 2 columns for footer on tablets */
+  .grid-footer {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .hero-section {
+    flex-direction: row !important;
+    text-align: left !important;
+  }
+}
+
+/* Desktop (1024px and up) */
+@media (min-width: 1024px) {
+  section {
+    padding: 80px 0;
+  }
+
+  /* 4 columns for products on desktop as per wireframe */
+  .grid-products {
+    grid-template-columns: repeat(4, 1fr);
+  }
+
+  /* Match the wireframe's asymmetric collection layout */
+  .grid-collections {
+    grid-template-columns: 2fr 1fr;
+  }
+
+  .grid-footer {
+    grid-template-columns: 1.5fr 1fr 1fr 1fr 1.5fr;
+  }
+}
+
+/* 7. COMPONENT SPECIFIC TWEAKS */
+.product-card {
+  text-align: center;
+  transition: var(--transition);
+}
+
+.product-card:hover {
+  transform: translateY(-5px);
+}
+
+.image-placeholder {
+  background-color: #eee;
+  aspect-ratio: 3/4;
+  width: 100%;
+  display: block;
+}
+
+.deal-section {
+  background-color: var(--light-grey);
+  display: flex;
+  flex-direction: column; /* Stacked on mobile */
+  gap: 40px;
+}
+
+@media (min-width: 768px) {
+  .deal-section {
+    flex-direction: row; /* Side-by-side on desktop */
+  }
+}
